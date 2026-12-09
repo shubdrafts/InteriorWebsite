@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bharath Interior Decor — Plywood, Laminates &amp; Louvers · Mangaluru</title>
+<meta name="description" content="Bharath Interior Decor, Kankanady, Mangaluru. A showroom of plywood, laminates, louvers and interior materials for residential and commercial spaces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Hanken+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ivory:#F2EDE4;
+    --paper:#E8E0D3;
+    --ink:#1B1916;
+    --ink-soft:#3A3530;
+    --muted:#7D746A;
+    --line:rgba(27,25,22,.14);
+    --brass:#A6845A;
+    --walnut:#4A3324;
+    --serif:"Cormorant Garamond", "Times New Roman", serif;
+    --sans:"Hanken Grotesk", system-ui, sans-serif;
+    --pad:clamp(20px, 5vw, 72px);
+    --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    --woodgrain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.003 .05' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.1 -.25'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ivory);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-weight:400;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  body::before{ /* paper grain over everything */
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:100;
+    background-image:var(--grain);opacity:.07;mix-blend-mode:multiply;
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--walnut);color:var(--ivory)}
+
+  .eyebrow{
+    font-family:var(--sans);font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--muted);font-weight:500;
+  }
+  .serif{font-family:var(--serif);font-weight:300}
+  em{font-family:var(--serif);font-style:italic;font-weight:300}
+
+  /* ---------- NAV ---------- */
+  header.nav{
+    position:fixed;top:0;left:0;right:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:22px var(--pad);
+    transition:background .5s ease, padding .5s ease, border-color .5s ease;
+    border-bottom:1px solid transparent;
+  }
+  header.nav.scrolled{
+    background:rgba(242,237,228,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    padding:14px var(--pad);border-color:var(--line);
+  }
+  .brand{display:flex;align-items:baseline;gap:12px}
+  .brand .mark{
+    font-family:var(--serif);font-size:26px;font-weight:400;letter-spacing:.02em;line-height:1;
+  }
+  .brand .sub{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted)}
+  nav ul{display:flex;gap:38px;list-style:none}
+  nav a{font-size:13px;letter-spacing:.06em;position:relative;color:var(--ink-soft)}
+  nav a::after{content:"";position:absolute;left:0;bottom:-4px;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+  nav a:hover::after{transform:scaleX(1);transform-origin:left}
+  .nav-cta{
+    font-size:12px;letter-spacing:.14em;text-transform:uppercase;
+    border:1px solid var(--ink);padding:11px 20px;border-radius:100px;
+    transition:background .4s, color .4s;
+  }
+  .nav-cta:hover{background:var(--ink);color:var(--ivory)}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    min-height:100vh;min-height:100svh;
+    display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,5vw,90px);
+    padding:140px var(--pad) 60px;align-items:center;position:relative;
+  }
+  .hero h1{
+    font-family:var(--serif);font-weight:300;
+    font-size:clamp(54px, 8.2vw, 132px);
+    line-height:.92;letter-spacing:-.02em;margin:28px 0 36px;
+  }
+  .hero h1 em{color:var(--walnut)}
+  .hero h1 .line{display:block;overflow:hidden}
+  .hero h1 .line span{display:inline-block;transform:translateY(105%);animation:rise 1.3s cubic-bezier(.16,.84,.24,1) forwards}
+  .hero h1 .line:nth-child(2) span{animation-delay:.12s}
+  .hero h1 .line:nth-child(3) span{animation-delay:.24s}
+  @keyframes rise{to{transform:none}}
+  .hero p.lede{max-width:440px;color:var(--ink-soft);font-size:17px;font-weight:300}
+  .hero-actions{display:flex;gap:28px;align-items:center;margin-top:44px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:14px;
+    background:var(--ink);color:var(--ivory);
+    padding:17px 30px;border-radius:100px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+    transition:background .4s, gap .4s;
+  }
+  .btn:hover{background:var(--walnut);gap:20px}
+  .link-quiet{font-size:14px;border-bottom:1px solid var(--line);padding-bottom:3px;transition:border-color .4s}
+  .link-quiet:hover{border-color:var(--ink)}
+  .hero-meta{
+    position:absolute;left:var(--pad);right:var(--pad);bottom:28px;
+    display:flex;justify-content:space-between;font-size:12px;color:var(--muted);letter-spacing:.04em;
+  }
+  .stars{color:var(--brass);letter-spacing:.15em}
+
+  /* sample board */
+  .board{position:relative;height:min(78vh,680px);}
+  .swatch{
+    position:absolute;border-radius:2px;overflow:hidden;
+    box-shadow:0 1px 0 rgba(255,255,255,.25) inset, 0 30px 60px -30px rgba(40,25,10,.55), 0 10px 20px -12px rgba(40,25,10,.35);
+    opacity:0;transform:translateY(40px);
+    animation:settle 1.4s cubic-bezier(.16,.84,.24,1) forwards;
+  }
+  @keyframes settle{to{opacity:1;transform:var(--t, none)}}
+  .swatch figcaption{
+    position:absolute;left:16px;bottom:14px;font-size:10px;letter-spacing:.26em;text-transform:uppercase;
+    color:rgba(255,255,255,.82);
+  }
+  .swatch figcaption b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:15px;letter-spacing:0;text-transform:none;display:block;margin-bottom:2px}
+
+  .s-louver{ /* fluted wall panel */
+    width:46%;height:84%;left:4%;top:6%;
+    background:
+      repeating-linear-gradient(90deg, rgba(0,0,0,.34) 0px, rgba(0,0,0,.05) 3px, rgba(255,255,255,.10) 9px, rgba(0,0,0,.05) 15px, rgba(0,0,0,.34) 18px),
+      linear-gradient(180deg, #6E4C35, #4B3122);
+    animation-delay:.25s;
+  }
+  .s-louver::after, .s-ply::after, .s-lam::after{
+    content:"";position:absolute;inset:0;background-image:var(--woodgrain);background-size:cover;mix-blend-mode:multiply;opacity:.4;
+  }
+  .s-ply{ /* plywood edge + face */
+    width:44%;height:46%;right:2%;top:0;
+    background:linear-gradient(160deg,#D9B98E,#C29A6C 60%,#B48A5C);
+    animation-delay:.4s;--t:rotate(1.5deg);
+  }
+  .s-ply .edge{
+    position:absolute;left:0;right:0;bottom:0;height:22px;
+    background:repeating-linear-gradient(180deg,#E2C9A2 0 2px,#9C7148 2px 3.5px,#D6B88E 3.5px 6px);
+    border-top:1px solid rgba(0,0,0,.15);z-index:2;
+  }
+  .s-ply figcaption{bottom:36px;color:rgba(40,25,10,.72)}
+  .s-lam{ /* matte charcoal laminate */
+    width:40%;height:40%;right:8%;bottom:4%;
+    background:linear-gradient(135deg,#2B2825,#1E1C1A);
+    animation-delay:.55s;--t:rotate(-2deg);
+  }
+  .s-lam::after{opacity:.18;mix-blend-mode:screen;filter:invert(1)}
+  .s-mica{ /* glossy stone-white mica */
+    width:24%;height:22%;left:34%;bottom:0;
+    background:
+      linear-gradient(115deg, rgba(255,255,255,0) 30%, rgba(255,255,255,.65) 46%, rgba(255,255,255,0) 60%),
+      radial-gradient(120% 90% at 20% 20%, #F7F3EC, #DCD5C9);
+    animation-delay:.7s;--t:rotate(3deg);z-index:3;
+  }
+  .s-mica figcaption{color:rgba(27,25,22,.6)}
+  .board .tag{
+    position:absolute;right:0;top:50%;transform:translate(calc(50% + 34px),-50%) rotate(90deg);
+    font-size:10px;letter-spacing:.4em;text-transform:uppercase;color:var(--muted);white-space:nowrap;
+  }
+
+  /* ---------- MARQUEE ---------- */
+  .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden;padding:22px 0;white-space:nowrap}
+  .marquee .track{display:inline-flex;gap:56px;animation:slide 38s linear infinite;padding-left:56px}
+  .marquee span{font-family:var(--serif);font-size:30px;font-weight:300;font-style:italic;color:var(--ink-soft)}
+  .marquee i{font-style:normal;color:var(--brass);font-size:14px;align-self:center}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:clamp(90px,12vw,170px) var(--pad)}
+  .sec-head{display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:end;margin-bottom:clamp(50px,7vw,90px)}
+  .sec-head h2{font-family:var(--serif);font-weight:300;font-size:clamp(40px,5.4vw,82px);line-height:1;letter-spacing:-.015em}
+  .sec-head p{max-width:460px;color:var(--ink-soft);font-weight:300;justify-self:end}
+
+  /* intro statement */
+  .intro{display:grid;grid-template-columns:200px 1fr;gap:40px}
+  .intro p.big{
+    font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.4vw,50px);line-height:1.22;letter-spacing:-.005em;max-width:1050px;
+  }
+  .intro p.big em{color:var(--walnut)}
+
+  /* collection list */
+  .collection{background:var(--paper);position:relative}
+  .rows{border-top:1px solid var(--line)}
+  .row{
+    display:grid;grid-template-columns:80px 1.1fr 1.4fr 140px;gap:30px;align-items:center;
+    padding:38px 0;border-bottom:1px solid var(--line);position:relative;cursor:default;
+  }
+  .row .no{font-size:12px;letter-spacing:.2em;color:var(--muted)}
+  .row h3{font-family:var(--serif);font-weight:300;font-size:clamp(34px,4vw,60px);line-height:1;transition:transform .7s cubic-bezier(.16,.84,.24,1)}
+  .row p{color:var(--ink-soft);font-weight:300;max-width:440px}
+  .row .chip{
+    width:140px;height:84px;border-radius:2px;justify-self:end;position:relative;overflow:hidden;
+    clip-path:inset(0 0 0 100%);transition:clip-path .8s cubic-bezier(.16,.84,.24,1);
+  }
+  .row:hover .chip{clip-path:inset(0 0 0 0)}
+  .row:hover h3{transform:translateX(14px)}
+  .chip::after{content:"";position:absolute;inset:0;background-image:var(--woodgrain);background-size:cover;mix-blend-mode:multiply;opacity:.5}
+  .c-ply{background:linear-gradient(160deg,#D9B98E,#B48A5C)}
+  .c-lam{background:linear-gradient(135deg,#8C6A4F,#5E4231)}
+  .c-lou{background:repeating-linear-gradient(90deg, rgba(0,0,0,.35) 0, rgba(255,255,255,.1) 7px, rgba(0,0,0,.35) 13px),#5A3C2A}
+  .c-mica{background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.7) 50%,transparent 62%),#E4DDD1}
+  .c-mica::after{display:none}
+
+  /* for spaces */
+  .spaces{display:grid;grid-template-columns:1fr 1fr;gap:2px;padding:0;background:var(--line)}
+  .space{
+    background:var(--ivory);padding:clamp(60px,8vw,120px) var(--pad);
+    min-height:520px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;
+  }
+  .space.dark{background:var(--ink);color:var(--ivory)}
+  .space.dark .eyebrow{color:rgba(242,237,228,.55)}
+  .space.dark p{color:rgba(242,237,228,.72)}
+  .space h3{font-family:var(--serif);font-weight:300;font-size:clamp(44px,5vw,78px);line-height:.98;margin:20px 0 26px}
+  .space p{max-width:400px;font-weight:300;color:var(--ink-soft)}
+  .space .num{font-family:var(--serif);font-size:180px;line-height:.8;font-weight:300;position:absolute;right:var(--pad);bottom:-20px;opacity:.06}
+  .space.dark .num{opacity:.08}
+
+  /* reviews */
+  .reviews{text-align:left}
+  .score{display:flex;align-items:baseline;gap:22px;margin-bottom:70px;flex-wrap:wrap}
+  .score .n{font-family:var(--serif);font-size:clamp(90px,11vw,170px);line-height:.85;font-weight:300}
+  .score .of{color:var(--muted);font-size:14px;line-height:1.5}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(30px,4vw,70px)}
+  blockquote{border-top:1px solid var(--ink);padding-top:28px}
+  blockquote p{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2vw,28px);line-height:1.3;margin-bottom:24px}
+  blockquote cite{font-style:normal;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+  /* visit */
+  .visit{background:var(--ink);color:var(--ivory);display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,100px)}
+  .visit .eyebrow{color:rgba(242,237,228,.5)}
+  .visit h2{font-family:var(--serif);font-weight:300;font-size:clamp(46px,6vw,96px);line-height:.95;letter-spacing:-.015em;margin:22px 0 56px}
+  .visit h2 em{color:#C9A878}
+  .details{display:grid;grid-template-columns:1fr 1fr;gap:44px 40px}
+  .details h4{font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:rgba(242,237,228,.5);font-weight:500;margin-bottom:12px}
+  .details p, .details a{font-weight:300;font-size:16px;color:rgba(242,237,228,.9);line-height:1.6}
+  .details a{border-bottom:1px solid rgba(242,237,228,.25);transition:border-color .4s}
+  .details a:hover{border-color:#C9A878}
+  .open-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8FB28A;margin-right:10px;vertical-align:middle;box-shadow:0 0 0 4px rgba(143,178,138,.18)}
+  .visit .btn{background:var(--ivory);color:var(--ink);margin-top:56px}
+  .visit .btn:hover{background:#C9A878}
+  .map{position:relative;min-height:520px;border-radius:2px;overflow:hidden;background:#2A2622 linear-gradient(rgba(242,237,228,.05) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(90deg,rgba(242,237,228,.05) 1px,transparent 1px) 0 0/40px 40px}
+  .map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(1) contrast(.9) brightness(.85) sepia(.25)}
+  .map .pin{
+    position:absolute;left:18px;bottom:18px;background:var(--ivory);color:var(--ink);
+    padding:14px 18px;font-size:12px;letter-spacing:.06em;border-radius:2px;pointer-events:none
+  }
+  .map .pin b{font-family:var(--serif);font-size:18px;font-weight:400;display:block;letter-spacing:0}
+
+  footer{
+    background:var(--ink);color:rgba(242,237,228,.5);border-top:1px solid rgba(242,237,228,.12);
+    padding:34px var(--pad);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:12px;letter-spacing:.04em
+  }
+  footer .mark{font-family:var(--serif);font-size:20px;color:var(--ivory);letter-spacing:.02em}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity 1.2s cubic-bezier(.16,.84,.24,1), transform 1.2s cubic-bezier(.16,.84,.24,1)}
+  .reveal.in{opacity:1;transform:none}
+
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after{animation-duration:.01ms !important;animation-delay:0s !important;transition:none !important}
+    .reveal{opacity:1;transform:none}
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 980px){
+    nav ul{display:none}
+    .hero{grid-template-columns:1fr;padding-top:120px;padding-bottom:100px}
+    .board{height:440px}
+    .board .tag{display:none}
+    .hero-meta{position:static;grid-column:1;flex-direction:column;gap:6px}
+    .sec-head{grid-template-columns:1fr}
+    .sec-head p{justify-self:start}
+    .intro{grid-template-columns:1fr;gap:20px}
+    .row{grid-template-columns:50px 1fr;gap:10px 20px}
+    .row p{grid-column:2}
+    .row .chip{display:none}
+    .spaces{grid-template-columns:1fr}
+    .space{min-height:420px}
+    .quotes{grid-template-columns:1fr}
+    .visit{grid-template-columns:1fr}
+    .map{min-height:380px}
+  }
+  @media (max-width: 520px){
+    .brand .sub{display:none}
+    .details{grid-template-columns:1fr}
+    .nav-cta{padding:9px 14px;font-size:11px}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Bharath Interior Decor home">
+    <span class="mark">Bharath</span>
+    <span class="sub">Interior Decor</span>
+  </a>
+  <nav aria-label="Primary">
+    <ul>
+      <li><a href="#collection">Collection</a></li>
+      <li><a href="#spaces">Spaces</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+  </nav>
+  <a class="nav-cta" href="tel:+919035977140">Call the showroom</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div>
+      <span class="eyebrow">Kankanady &middot; Mangaluru</span>
+      <h1>
+        <span class="line"><span>Surfaces</span></span>
+        <span class="line"><span>that <em>quietly</em></span></span>
+        <span class="line"><span>shape a room.</span></span>
+      </h1>
+      <p class="lede">A material showroom for plywood, laminates, louvers and mica, chosen with care for homes and commercial interiors across Mangaluru.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#visit">Visit the showroom <span aria-hidden="true">&rarr;</span></a>
+        <a class="link-quiet" href="#collection">Browse the collection</a>
+      </div>
+    </div>
+
+    <div class="board" aria-hidden="true">
+      <figure class="swatch s-louver"><figcaption><b>Louvers</b>Fluted panel</figcaption></figure>
+      <figure class="swatch s-ply"><span class="edge"></span><figcaption><b>Plywood</b>Face &amp; core</figcaption></figure>
+      <figure class="swatch s-lam"><figcaption><b>Laminates</b>Matte finish</figcaption></figure>
+      <figure class="swatch s-mica"><figcaption><b>Mica</b>Gloss</figcaption></figure>
+      <span class="tag">Material library &mdash; No. 25-2-99/1</span>
+    </div>
+
+    <div class="hero-meta">
+      <span><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>&nbsp; 4.5 on Google &middot; 24 reviews</span>
+      <span>Mezzanine floor, Lilia Arcade, Kankanady Old Road</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Plywood</span><i>&#10022;</i><span>Laminates</span><i>&#10022;</i><span>Louvers</span><i>&#10022;</i><span>Mica</span><i>&#10022;</i><span>Interior materials</span><i>&#10022;</i><span>Residential</span><i>&#10022;</i><span>Commercial</span><i>&#10022;</i>
+      <span>Plywood</span><i>&#10022;</i><span>Laminates</span><i>&#10022;</i><span>Louvers</span><i>&#10022;</i><span>Mica</span><i>&#10022;</i><span>Interior materials</span><i>&#10022;</i><span>Residential</span><i>&#10022;</i><span>Commercial</span><i>&#10022;</i>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section class="intro">
+    <span class="eyebrow reveal">The showroom</span>
+    <p class="big reveal">Tucked onto the mezzanine of Lilia Arcade, our showroom is a place to <em>see and touch</em> the materials before they become your walls, wardrobes and counters &mdash; branded boards and finishes, honest advice, and pricing our customers tell us is the best in Mangalore.</p>
+  </section>
+
+  <!-- COLLECTION -->
+  <section class="collection" id="collection">
+    <div class="sec-head">
+      <h2 class="reveal">The <em>collection</em></h2>
+      <p class="reveal">Branded interior materials for every layer of a space, from the structure inside a cabinet to the finish your hand rests on.</p>
+    </div>
+    <div class="rows">
+      <article class="row reveal">
+        <span class="no">01</span>
+        <h3>Plywood</h3>
+        <p>Dependable boards for furniture, wardrobes and kitchens &mdash; the foundation that everything else is built on.</p>
+        <span class="chip c-ply"></span>
+      </article>
+      <article class="row reveal">
+        <span class="no">02</span>
+        <h3>Laminates</h3>
+        <p>A wide range of finishes, textures and tones to dress cabinetry and furniture with a lasting surface.</p>
+        <span class="chip c-lam"></span>
+      </article>
+      <article class="row reveal">
+        <span class="no">03</span>
+        <h3>Louvers</h3>
+        <p>Branded fluted and slatted panels that bring rhythm, depth and warmth to walls, partitions and ceilings.</p>
+        <span class="chip c-lou"></span>
+      </article>
+      <article class="row reveal">
+        <span class="no">04</span>
+        <h3>Mica &amp; surfaces</h3>
+        <p>Decorative mica sheets and interior surfaces in matte and gloss, for clean, finished lines.</p>
+        <span class="chip c-mica"></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- SPACES -->
+  <section class="spaces" id="spaces">
+    <div class="space reveal">
+      <div>
+        <span class="eyebrow">For the home</span>
+        <h3>Residential<br><em>interiors</em></h3>
+        <p>Bedrooms, kitchens, living rooms and wardrobes &mdash; materials picked to feel right every day for years to come.</p>
+      </div>
+      <span class="num" aria-hidden="true">I</span>
+    </div>
+    <div class="space dark reveal">
+      <div>
+        <span class="eyebrow">For business</span>
+        <h3>Commercial<br><em>spaces</em></h3>
+        <p>Offices, retail and hospitality fit-outs that need durable finishes and a supplier who can keep pace with the project.</p>
+      </div>
+      <span class="num" aria-hidden="true">II</span>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="score reveal">
+      <span class="n">4.5</span>
+      <span class="of"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span><br>Average from 24 reviews on Google</span>
+    </div>
+    <div class="quotes">
+      <blockquote class="reveal">
+        <p>&ldquo;Excellent collection and top quality plywood &amp; laminates. Got the best price compared to other shops in Mangalore.&rdquo;</p>
+        <cite>S. Kotian</cite>
+      </blockquote>
+      <blockquote class="reveal">
+        <p>&ldquo;A wide range of branded louvers and interior materials for both residential and commercial spaces. The customer service is outstanding.&rdquo;</p>
+        <cite>Saleeth</cite>
+      </blockquote>
+      <blockquote class="reveal">
+        <p>&ldquo;Good price and nice showroom.&rdquo;</p>
+        <cite>Google review</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="visit" id="visit">
+    <div>
+      <span class="eyebrow reveal">Visit us</span>
+      <h2 class="reveal">Come see the<br>materials <em>in person.</em></h2>
+      <div class="details reveal">
+        <div>
+          <h4>Address</h4>
+          <p>Mezzanine floor, Lilia Arcade<br>25-2-99/1, Kankanady Old Road<br>Kankanady, Mangaluru<br>Karnataka 575002</p>
+        </div>
+        <div>
+          <h4>Hours</h4>
+          <p><span class="open-dot" aria-hidden="true"></span>Closes at 7 PM<br>Call ahead to confirm timings</p>
+        </div>
+        <div>
+          <h4>Phone</h4>
+          <p><a href="tel:+919035977140">090359 77140</a></p>
+        </div>
+        <div>
+          <h4>Plus code</h4>
+          <p>VV96+GQ Mangaluru</p>
+        </div>
+      </div>
+      <a class="btn reveal" href="https://www.google.com/maps/search/?api=1&amp;query=Bharath+Interior+Decor+Kankanady+Mangaluru" target="_blank" rel="noopener">Get directions <span aria-hidden="true">&nearr;</span></a>
+    </div>
+    <div class="map reveal">
+      <iframe title="Map to Bharath Interior Decor" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Bharath+Interior+Decor,+Kankanady+Old+Rd,+Mangaluru+575002&amp;z=16&amp;output=embed"></iframe>
+      <div class="pin"><b>Bharath Interior Decor</b>Lilia Arcade, Kankanady</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span class="mark">Bharath Interior Decor</span>
+  <span>Plywood &middot; Laminates &middot; Louvers &middot; Mica &mdash; Kankanady, Mangaluru</span>
+  <span>&copy; <span id="yr">2026</span></span>
+</footer>
+
+<script>
+  // nav state
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 40);
+  onScroll(); window.addEventListener('scroll', onScroll, {passive:true});
+
+  // reveal on scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+  document.querySelectorAll('.reveal').forEach((el, i) => {
+    el.style.transitionDelay = (el.parentElement.querySelectorAll('.reveal').length > 1 ? ([...el.parentElement.children].indexOf(el) % 4) * 90 : 0) + 'ms';
+    io.observe(el);
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
